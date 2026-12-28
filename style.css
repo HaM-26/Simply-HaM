@@ -1,46 +1,79 @@
 body {
   margin: 0;
-  background: rgb(207, 38, 94) ;
-  color: rgb(39, 7, 112);
+  background: #F4E9D4;
+  color: #49372C;
   text-align: center;
 }
 
 header {
-  background: rgb(231, 243, 69) ;
+  background: #C69D77 ;
   padding: 10px;
 }
 
 header a {
-  color: rgb(241, 85, 12) ;
+  color: #795B43 ;
   text-decoration: none;
   margin: 10px;
 }
 
 header a:hover {
-  text-shadow: 0 0 10px rgb(53, 14, 145) ;
+  text-shadow: 0 0 10px #E5CDB0 ;
 }
+
 img {
-  width: 200px;
-  display: block;
-  margin: 20px 0 20px 20px;
+    width: 250px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
 }
+
+img:hover {
+    transform: scale(1.04);
+}
+
 * {
   font-family: 'DynaPuff', cursive !important;
 }
 h1, h2, h3, p, a {
-  text-shadow: 0 0 10px #21597c ;
+  text-shadow: 0 0 10px #E5CDB0 ;
 }
-
-img {
-  box-shadow: 0 0 25px 8px rgb(35, 50, 134);
-}
-/* Make all links in the body the same color (even after clicking) */
 a, a:visited {
-  color: rgb(39, 7, 112); /* Matches your body text color, or pick any color you want */
-  text-decoration: none;
+  color: #795B43;
   margin: 0 10px;
 }
+img {
+  box-shadow: 0 0 25px 8px #C69D77;
+}
 
-a:hover {
-  text-shadow: 0 0 10px rgb(231, 243, 69); /* Optional glow on hover */
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+nav a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #F4E9D4;
+    color: #49372C;
+    text-decoration: none;
+
+    padding: 16px 20px;
+    border-radius: 18px;
+    margin: 0;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    box-shadow: 0 4px 10px rgba(73, 55, 44, 0.20);
+}
+nav a:hover {
+    background-color: #E5CDB0;
+    transform: translateY(-4px);
+    box-shadow: 0 7px 15px rgba(73, 55, 44, 0.25);
 }
